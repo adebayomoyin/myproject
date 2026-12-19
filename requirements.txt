@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+nltk
+beautifulsoup4
+lxml
+tensorflow
+tf-keras

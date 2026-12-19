@@ -1,0 +1,11 @@
+# Datasets and generated files (kept out of the repository)
+data/
+*.csv
+*.zip
+*.json
+*.mp4
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
