@@ -5,7 +5,7 @@ skin thickness, insulin, BMI, diabetes pedigree function, age).
 
 ## Approach
 - **Data:** the public [Pima Indians Diabetes dataset](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database)
-  (768 patients), downloaded from Kaggle automatically. Stratified 70/15/15 split into train, validation and test sets.
+  (768 patients), downloaded automatically from a public copy, so no Kaggle login is needed. Stratified 70/15/15 split into train, validation and test sets.
 - **Model:** Keras functional API with one input per feature, each normalised with statistics learned from the
   training data, then Dense 32 (ReLU) → Dropout 0.5 → sigmoid output.
 - **Training:** Adam, binary cross-entropy, early stopping on validation loss.
