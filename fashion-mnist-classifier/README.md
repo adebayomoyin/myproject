@@ -16,6 +16,10 @@ A fully connected neural network that classifies 28×28 greyscale images of clot
 - Removed duplicated and mixed `keras` / `tensorflow.keras` imports.
 
 ## How to run
+Open `fashion_mnist_mlp.ipynb` in Google Colab
+([open in Colab](https://colab.research.google.com/github/adebayomoyin/myproject/blob/main/fashion-mnist-classifier/fashion_mnist_mlp.ipynb))
+and run all cells, or run the script version locally:
+
 ```bash
 python fashion_mnist_mlp.py
 ```

@@ -16,5 +16,6 @@ Predicts whether an Amazon food review is positive (4â€“5 stars) or negative (1â
 - Data path points to a `data/` folder; printing the first reviews no longer breaks after rows are dropped.
 
 ## How to run
-Put `AmazonReviews.zip` (the Amazon Fine Food Reviews CSV, zipped, with `Score`, `Text` and `Summary` columns) in
-`amazon-review-sentiment-lstm/data/` and run the notebook, ideally in Google Colab with a GPU.
+Open the notebook in Google Colab (badge at the top), choose a GPU runtime and run all cells. The data cell downloads
+the [Amazon Fine Food Reviews dataset](https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews) from Kaggle and
+uses the first 100,000 reviews. To use your own copy, put `AmazonReviews.zip` in `amazon-review-sentiment-lstm/data/`.
