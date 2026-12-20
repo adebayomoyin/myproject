@@ -4,9 +4,8 @@ Cleans tweets (lower-casing, punctuation removal, lemmatisation, stop-word remov
 turns them into TF-IDF vectors and trains a class-weighted SVM.
 
 Data: the Analytics Vidhya Twitter hate-speech dataset (train.csv: id, label, tweet;
-test.csv: id, tweet). It is downloaded from Kaggle automatically
-(arkhoshghalb/twitter-sentiment-analysis-hatred-speech) unless train.csv and test.csv
-are already in a data/ folder next to this script.
+test.csv: id, tweet). A public copy is downloaded automatically
+unless train.csv and test.csv are already in a data/ folder next to this script.
 """
 
 # import libraries
@@ -44,15 +43,15 @@ import matplotlib.pyplot as plt
 
 RANDOM_SEED = 100
 
-# Load our train and test csv: use data/ if present, otherwise download from Kaggle
+# Load our train and test csv: use data/ if present, otherwise download a public copy (no login needed)
 import os
+DATA_URL = "https://raw.githubusercontent.com/sharmaroshan/Twitter-Sentiment-Analysis/master/"
 if os.path.exists("data/train.csv") and os.path.exists("data/test.csv"):
-    data_dir = "data"
+    train = pd.read_csv("data/train.csv")
+    test = pd.read_csv("data/test.csv")
 else:
-    import kagglehub
-    data_dir = kagglehub.dataset_download("arkhoshghalb/twitter-sentiment-analysis-hatred-speech")
-train = pd.read_csv(os.path.join(data_dir, "train.csv"))
-test = pd.read_csv(os.path.join(data_dir, "test.csv"))
+    train = pd.read_csv(DATA_URL + "train_tweet.csv")
+    test = pd.read_csv(DATA_URL + "test_tweets.csv")
 
 # Let's look at the first 5 rows of our training data
 print(train.head())

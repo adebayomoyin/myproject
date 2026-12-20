@@ -18,10 +18,9 @@ Data: the [Analytics Vidhya Twitter dataset on Kaggle](https://www.kaggle.com/da
 ## How to run
 Open `tweet_sentiment.ipynb` in Google Colab
 ([open in Colab](https://colab.research.google.com/github/adebayomoyin/myproject/blob/main/tweet-sentiment/tweet_sentiment.ipynb))
-and run all cells. The dataset downloads from Kaggle automatically. To run the script locally instead, from inside the
+and run all cells. The dataset downloads automatically from a public copy, so no Kaggle login is needed. To run the script locally instead, from inside the
 `tweet-sentiment` folder:
 
 ```bash
-pip install kagglehub
 python tweet_sentiment.py
 ```
