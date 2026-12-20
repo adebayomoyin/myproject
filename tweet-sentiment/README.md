@@ -1,6 +1,7 @@
-# Tweet Sentiment Classification
+# Tweet Classification: Detecting Racist or Sexist Tweets
 
-Classifies tweets by sentiment label using classical NLP and a Support Vector Machine.
+Flags racist or sexist tweets (label 1) versus other tweets (label 0) using classical NLP and a Support Vector Machine.
+Data: the [Analytics Vidhya Twitter dataset on Kaggle](https://www.kaggle.com/datasets/arkhoshghalb/twitter-sentiment-analysis-hatred-speech) (about 32,000 labelled tweets; contains offensive language).
 
 ## Approach
 - **Cleaning** – lower-casing, link removal, `@handle` removal, punctuation and number removal, lemmatisation, stop-word removal.
@@ -15,9 +16,12 @@ Classifies tweets by sentiment label using classical NLP and a Support Vector Ma
 - Data paths point to a `data/` folder; results print when run as a script.
 
 ## How to run
-Put `train.csv` (`id, tweet, label`) and `test.csv` (`id, tweet`) in `tweet-sentiment/data/`, then from inside the
+Open `tweet_sentiment.ipynb` in Google Colab
+([open in Colab](https://colab.research.google.com/github/adebayomoyin/myproject/blob/main/tweet-sentiment/tweet_sentiment.ipynb))
+and run all cells. The dataset downloads from Kaggle automatically. To run the script locally instead, from inside the
 `tweet-sentiment` folder:
 
 ```bash
+pip install kagglehub
 python tweet_sentiment.py
 ```
