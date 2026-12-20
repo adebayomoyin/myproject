@@ -9,6 +9,10 @@ A fully connected neural network that classifies 28×28 greyscale images of clot
 - Adam optimiser, categorical cross-entropy, early stopping (patience 3, best weights restored).
 - Accuracy and loss curves plotted for training and validation.
 
+## Results
+Run in Google Colab on 20 December 2026: **87.6% accuracy on the 10,000 unseen test images** (test loss 0.346).
+Early stopping ended training after 7 epochs and kept the best weights. For comparison, guessing at random scores 10%.
+
 ## Fixes in this version
 - **The test set is no longer used during training.** It was used as validation data for early stopping, which
   leaks test information into model selection. Training now validates on 10% of the training data, and the test set
