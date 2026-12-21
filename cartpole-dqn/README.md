@@ -14,5 +14,11 @@ adapted from the TensorFlow Agents DQN tutorial.
 - Evaluation uses 10 episodes instead of 1,000, so training finishes much faster.
 - Removed a duplicated, commented-out network definition.
 
+## Known issue (December 2026)
+This notebook does not currently run on Google Colab. It is built on the TF-Agents tutorial, which needs the
+Reverb replay-buffer library and the old `gym` package. Reverb has no release for Colab's current Python version,
+and `gym` fails to install, so the setup cell fails. A rewrite using `gymnasium` and a standard replay buffer is
+planned.
+
 ## How to run
 Open `cartpole_dqn.ipynb` in Google Colab (badge at the top) and run all cells. The first cell installs the dependencies.
