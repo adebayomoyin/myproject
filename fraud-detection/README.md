@@ -8,7 +8,7 @@ Final MSc project. Predicts whether a mobile-money transaction is fraudulent.
 3. **Preparation** – drop ID columns, encode transaction type, stratified 80/20 train/test split.
 4. **Scaling and PCA** – standardise features and use PCA to remove the strong multicollinearity found with VIF.
 5. **Models** – Decision Tree, Random Forest and linear SVM, compared with accuracy, precision/recall, ROC AUC and confusion matrices.
-6. **Tuning** – grid search with 5-fold cross-validation, then a final test-set evaluation of the tuned models.
+6. **Tuning** – 5-fold cross-validated search (randomised search over 20 settings for the Random Forest, full grid search for the Decision Tree), then a final test-set evaluation of the tuned models.
 
 ## Fixes in this version
 - **Test data now goes through the same scaling and PCA as the training data.** Previously the models were trained
