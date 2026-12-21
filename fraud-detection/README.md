@@ -10,6 +10,21 @@ Final MSc project. Predicts whether a mobile-money transaction is fraudulent.
 5. **Models** – Decision Tree, Random Forest and linear SVM, compared with accuracy, precision/recall, ROC AUC and confusion matrices.
 6. **Tuning** – 5-fold cross-validated search (randomised search over 20 settings for the Random Forest, full grid search for the Decision Tree), then a final test-set evaluation of the tuned models.
 
+## Results
+Run in Google Colab on 21 December 2026 on the full PaySim data (6.36 million transactions), balanced to
+16,426 transactions (half fraud, half not) and tested on a held-out 20% (3,286 transactions):
+
+| Model | Accuracy | ROC AUC |
+|---|---|---|
+| Random Forest (tuned) | 97.4% | 0.997 |
+| Random Forest | 97.5% | 0.997 |
+| Decision Tree (tuned) | 96.2% | 0.980 |
+| Linear SVM | 87.7% | – |
+
+Because the test set is balanced, guessing would score 50%. The Random Forest catches 98% of fraud cases with 97%
+precision. These scores are on balanced data; in real use fraud is about 0.13% of transactions, so precision
+would be much lower and the decision threshold would need tuning.
+
 ## Fixes in this version
 - **Test data now goes through the same scaling and PCA as the training data.** Previously the models were trained
   on scaled, PCA-transformed data but tested on raw data, which made results unreliable (the Random Forest predicted
