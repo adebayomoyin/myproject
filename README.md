@@ -23,7 +23,7 @@ pip install -r requirements.txt
 ```
 
 Datasets are not stored in this repository. Each notebook downloads its data automatically
-(from Kaggle or Keras), so the projects run top to bottom in Colab with no setup.
+(public copies, no logins needed), so the projects run top to bottom in Colab with no setup.
 
 ## Skills
 

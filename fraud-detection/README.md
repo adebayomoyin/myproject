@@ -20,6 +20,6 @@ Final MSc project. Predicts whether a mobile-money transaction is fraudulent.
 - "% of balance lost" is now a real percentage; removed a cell that had no effect.
 
 ## How to run
-Open `fraud_detection.ipynb` in Google Colab (badge at the top) and run all cells. The data cell downloads the
-public [PaySim dataset](https://www.kaggle.com/datasets/ealaxi/paysim1) from Kaggle automatically. To use your own
+Open `fraud_detection.ipynb` in Google Colab (badge at the top) and run all cells. The data cell downloads a
+public copy of the [PaySim dataset](https://www.kaggle.com/datasets/ealaxi/paysim1) automatically, with no Kaggle login needed. To use your own
 copy, put `fraudDetection.csv` in `fraud-detection/data/` first.
