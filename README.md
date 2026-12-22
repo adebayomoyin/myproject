@@ -10,6 +10,7 @@ natural language processing, time series forecasting, computer vision, deep lear
 | [Amazon Review Sentiment (LSTM)](amazon-review-sentiment-lstm/) | Predicts whether a product review is positive or negative | Text preprocessing, tokenisation, word embeddings, LSTM, dropout, L2, early stopping |
 | [Heart Rate Forecasting](heart-rate-forecasting/) | Forecasts minute-by-minute heart rate from a wearable patch | Chronological split, outlier handling, ADF/KPSS tests, ARIMA, walk-forward evaluation vs naive baseline |
 | [Diabetes Prediction](diabetes-classification/) | Predicts diabetes from 8 health measurements | Keras functional API, per-feature normalisation, dropout, early stopping, ROC AUC |
+| [Stroke Prediction](stroke-prediction/) | Predicts stroke from 10 health and lifestyle factors | Stratified split, leakage-free imputation, baseline comparison, logistic regression vs random forest, recall vs accuracy |
 | [Cats vs Dogs CNN](cats-vs-dogs-cnn/) | Tells photos of cats from photos of dogs | CNN, data augmentation, dropout, early stopping, held-out test set, confusion matrix |
 | [Fashion-MNIST Classifier](fashion-mnist-classifier/) | Recognises 10 types of clothing from images | Fully connected neural network, early stopping, training curves |
 | [CartPole DQN](cartpole-dqn/) | Teaches an agent to balance a pole on a cart | Deep Q-Network, replay buffer, TF-Agents |
