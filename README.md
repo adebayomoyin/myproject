@@ -1,6 +1,6 @@
 # Machine Learning & AI Projects
 
-Projects from my MSc in Artificial Intelligence, covering classical machine learning,
+Projects from my MSc in Artificial Intelligence and my own practice, covering classical machine learning,
 natural language processing, time series forecasting, computer vision, deep learning and reinforcement learning.
 
 | Project | What it does | Techniques |
@@ -11,6 +11,7 @@ natural language processing, time series forecasting, computer vision, deep lear
 | [Heart Rate Forecasting](heart-rate-forecasting/) | Forecasts minute-by-minute heart rate from a wearable patch | Chronological split, outlier handling, ADF/KPSS tests, ARIMA, walk-forward evaluation vs naive baseline |
 | [Diabetes Prediction](diabetes-classification/) | Predicts diabetes from 8 health measurements | Keras functional API, per-feature normalisation, dropout, early stopping, ROC AUC |
 | [Stroke Prediction](stroke-prediction/) | Predicts stroke from 10 health and lifestyle factors | Stratified split, leakage-free imputation, baseline comparison, logistic regression vs random forest, recall vs accuracy |
+| [Skin Type Classifier](skin-type-classifier/) (own experiment) | Tests whether oily, dry and normal skin can be told apart from photos. It did not beat the baseline | MobileNetV2 transfer learning, duplicate-safe split, baseline comparison, accuracy by skin tone |
 | [Cats vs Dogs CNN](cats-vs-dogs-cnn/) | Tells photos of cats from photos of dogs | CNN, data augmentation, dropout, early stopping, held-out test set, confusion matrix |
 | [Fashion-MNIST Classifier](fashion-mnist-classifier/) | Recognises 10 types of clothing from images | Fully connected neural network, early stopping, training curves |
 | [CartPole DQN](cartpole-dqn/) | Teaches an agent to balance a pole on a cart | Deep Q-Network, replay buffer, TF-Agents |
